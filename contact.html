@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tagaytay | My Favorite Place</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER: Non-semantic div layout -->
+  <div class="header" id="home">
+    <div class="logo">
+      <img src="images/logo.png" alt="Tagaytay Logo">
+    </div>
+    <h1>TAGAYTAY</h1>
+    <p>A cool escape with a beautiful view</p>
+  </div>
+
+  <!-- NAVIGATION MENU -->
+  <div class="navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+
+<!-- CONTACT SECTION -->
+  <div class="contact" id="contact">
+    <div class="container">
+      <h2 style="text-align:center;">Contact Us</h2>
+      <p style="text-align:center;">Send us a message using the form below.</p>
+      <div class="contact-box">
+        <form action="#" method="post" onsubmit="event.preventDefault(); alert('Thank you for your message! This is a sample form.');">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+
+          <div class="buttons">
+            <button class="submit" type="submit">Submit</button>
+            <button class="reset" type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <p><strong>CANICON, JEAN ALDREI C.</strong></p>
+    <p>CCS114 - Web Technologies | 1CS-A</p>
+    <p>Tagaytay - My Favorite Place.</p>
+  </div>
+
+</body>
+</html>
